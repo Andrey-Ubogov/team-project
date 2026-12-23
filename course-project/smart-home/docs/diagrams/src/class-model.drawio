@@ -1,0 +1,522 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Antigravity UML Generator" version="24.7.17">
+  <diagram id="diagram-1" name="Page-1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1980" pageHeight="1140" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cls_user" value="Пользователь" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="30" y="150" width="399" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_a1" value="- имя : string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="30" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_a2" value="- роль : РольПользователя" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="48" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="76" width="399" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_o1" value="+ ЗадатьКлимат(in комн : Комната, in темп : double) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="82" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_o2" value="+ ПрочитатьУведомления() : int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_user">
+          <mxGeometry x="0" y="100" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house" value="Дом" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="579" y="130" width="399" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_a1" value="- название : string {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="30" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_a2" value="- лимитМощностиВт : double {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="48" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_a3" value="+ /текущаяМощностьВт : double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="66" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="94" width="399" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_o1" value="+ ДобавитьКомнату(in комн : Комната) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="100" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_o2" value="+ ПроверитьЛимитМощности(in допВт : double) : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="118" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_house_o3" value="+ ПодсчитатьМощность() : double {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_house">
+          <mxGeometry x="0" y="136" width="399" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub" value="ЦентральныйХаб" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1108" y="120" width="457" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_a1" value="- режим : РежимРаботы = Штатный" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="30" width="457" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="58" width="457" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_o1" value="+ ОпроситьУстройства() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="64" width="457" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_o2" value="+ ВыполнитьЦиклАвтоматизации() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="82" width="457" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_o3" value="+ ОбработатьОтказДатчика(in д : Датчик) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="100" width="457" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_o4" value="+ СменитьРежим(in новыйРежим : РежимРаботы) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="118" width="457" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_hub_o5" value="+ ОтправитьУведомление(in текст : string, in срочное : bool) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_hub">
+          <mxGeometry x="0" y="136" width="457" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert" value="Уведомление" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1720" y="135" width="270" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert_a1" value="- текст : string {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_alert">
+          <mxGeometry x="0" y="30" width="270" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert_a2" value="- уровень : УровеньВажности {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_alert">
+          <mxGeometry x="0" y="48" width="270" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert_a3" value="- прочитано : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_alert">
+          <mxGeometry x="0" y="66" width="270" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_alert">
+          <mxGeometry x="0" y="94" width="270" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert_o1" value="+ ОтметитьПрочитанным() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_alert">
+          <mxGeometry x="0" y="100" width="270" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_alert_o2" value="+ ЯвляетсяСрочным() : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_alert">
+          <mxGeometry x="0" y="118" width="270" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room" value="Комната" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="130" y="405" width="353" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_a1" value="- название : string {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="30" width="353" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_a2" value="- целеваяТемпература : double = 22.0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="48" width="353" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="76" width="353" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_o1" value="+ РазместитьУстройство(in устр : Устройство) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="82" width="353" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_o2" value="+ ИзвлечьУстройство(in устр : Устройство) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="100" width="353" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_o3" value="+ ЗадатьЦелевуюТемпературу(in темп : double) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="118" width="353" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_room_o4" value="+ ТекущаяМощность() : double {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_room">
+          <mxGeometry x="0" y="136" width="353" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device" value="«abstract»&lt;br/&gt;&lt;i&gt;Устройство&lt;/i&gt;" style="swimlane;html=1;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="830" y="390" width="360" height="186" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_a1" value="# название : string {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="40" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_a2" value="# статус : СтатусУстройства = Активен" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="58" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_a3" value="# уровеньЗаряда : int = 100" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="76" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="104" width="360" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_o1" value="+ ОтветитьНаОпрос() : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="110" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_o2" value="+ ПометитьНедоступным() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="128" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_o3" value="+ ДоступноДляРаботы() : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="146" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_device_o4" value="&lt;i&gt;+ ВыполнитьЦикл() : void&lt;/i&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_device">
+          <mxGeometry x="0" y="164" width="360" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario" value="Сценарий" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="400" width="370" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_a1" value="- название : string" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="30" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_a2" value="- активен : bool = true" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="48" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_a3" value="- пороговоеЗначение : double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="66" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="94" width="370" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_o1" value="+ ГотовКЗапуску() : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="100" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_o2" value="+ ПроверитьУсловие() : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="118" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_o3" value="+ Выполнить(in запасМощностиВт : double) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="136" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_o4" value="+ Приостановить() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="154" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_scenario_o5" value="+ Возобновить() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_scenario">
+          <mxGeometry x="0" y="172" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sensor" value="«abstract»&lt;br/&gt;&lt;i&gt;Датчик&lt;/i&gt;" style="swimlane;html=1;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="435" y="675" width="370" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sensor_a1" value="# последнееПоказание : double = 0.0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_sensor">
+          <mxGeometry x="0" y="40" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sensor_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_sensor">
+          <mxGeometry x="0" y="68" width="370" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sensor_o1" value="+ ВыполнитьЦикл() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_sensor">
+          <mxGeometry x="0" y="74" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sensor_o2" value="&lt;i&gt;+ СчитатьПоказание() : double&lt;/i&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_sensor">
+          <mxGeometry x="0" y="92" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_sensor_o3" value="+ ПревышаетПорог(in порог : double) : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_sensor">
+          <mxGeometry x="0" y="110" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator" value="«abstract»&lt;br/&gt;&lt;i&gt;Актуатор&lt;/i&gt;" style="swimlane;html=1;fontStyle=3;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1075" y="675" width="370" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator_a1" value="# максМощностьВт : double {readOnly}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_actuator">
+          <mxGeometry x="0" y="40" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator_a2" value="# текущаяМощностьВт : double = 0.0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_actuator">
+          <mxGeometry x="0" y="58" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_actuator">
+          <mxGeometry x="0" y="86" width="370" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator_o1" value="+ ВыполнитьЦикл() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_actuator">
+          <mxGeometry x="0" y="92" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator_o2" value="&lt;i&gt;+ ВыполнитьКоманду(in уровень : double) : bool&lt;/i&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_actuator">
+          <mxGeometry x="0" y="110" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_actuator_o3" value="+ Остановить() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_actuator">
+          <mxGeometry x="0" y="128" width="370" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_temp" value="ДатчикТемпературы" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="230" y="915" width="330" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_temp_a1" value="- предыдущаяТемпература : double = 22.0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_temp">
+          <mxGeometry x="0" y="30" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_temp_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_temp">
+          <mxGeometry x="0" y="58" width="330" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_temp_o1" value="+ СчитатьПоказание() : double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_temp">
+          <mxGeometry x="0" y="64" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_temp_o2" value="+ ВыявитьУтечкуТепла() : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_temp">
+          <mxGeometry x="0" y="82" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_motion" value="ДатчикДвижения" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="605" y="915" width="330" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_motion_a1" value="- чувствительность : int = 5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_motion">
+          <mxGeometry x="0" y="30" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_motion_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_motion">
+          <mxGeometry x="0" y="58" width="330" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_motion_o1" value="+ СчитатьПоказание() : double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_motion">
+          <mxGeometry x="0" y="64" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_motion_o2" value="+ ОбнаруженоПрисутствие() : bool {query}" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_motion">
+          <mxGeometry x="0" y="82" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_heater" value="Обогреватель" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="915" width="335" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_heater_a1" value="- аварийныйРежим : bool = false" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_heater">
+          <mxGeometry x="0" y="30" width="335" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_heater_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_heater">
+          <mxGeometry x="0" y="58" width="335" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_heater_o1" value="+ ВыполнитьКоманду(in уровень : double) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_heater">
+          <mxGeometry x="0" y="64" width="335" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_heater_o2" value="+ ВключитьМаксимум() : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_heater">
+          <mxGeometry x="0" y="82" width="335" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_lamp" value="УмнаяЛампа" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#f8fafc;strokeColor=#1e293b;strokeWidth=1.5;fontSize=13;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="915" width="335" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_lamp_a1" value="- яркостьПроцент : int = 0" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_lamp">
+          <mxGeometry x="0" y="30" width="335" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_lamp_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="cls_lamp">
+          <mxGeometry x="0" y="58" width="335" height="6" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_lamp_o1" value="+ ВыполнитьКоманду(in уровень : double) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_lamp">
+          <mxGeometry x="0" y="64" width="335" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_lamp_o2" value="+ ИзменитьЯркость(in процент : int) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=Consolas;html=1;" vertex="1" parent="cls_lamp">
+          <mxGeometry x="0" y="82" width="335" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_user_house" value="проживает" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5082;exitDx=0;exitDy=0;entryX=0.0;entryY=0.519;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_user" target="cls_house">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_house_sl" value="1..*  жильцы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_user_house">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="18" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_house_dl" value="1  дом" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_user_house">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-12" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_house_hub" value="" style="startArrow=diamond;startFill=1;endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.519;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5823;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_house" target="cls_hub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_house_hub_sl" value="1  дом" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_house_hub">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="26" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_house_hub_dl" value="1  хаб" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_house_hub">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-14" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_alert" value="" style="startArrow=diamond;startFill=1;endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5823;exitDx=0;exitDy=0;entryX=0.0;entryY=0.55;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_hub" target="cls_alert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_hub_alert_sl" value="1  источник" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_hub_alert">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="26" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_alert_dl" value="0..*  уведомления" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_hub_alert">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_alert_user" value="адресовано" style="endArrow=open;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_alert" target="cls_user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1855.0" y="32" />
+              <mxPoint x="229.5" y="32" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_alert_user_sl" value="0..*  уведомления" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_alert_user">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_alert_user_dl" value="1  получатель" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_alert_user">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-14" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_house_room" value="" style="startArrow=diamond;startFill=1;endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.2256;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_house" target="cls_room">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="669" y="345" />
+              <mxPoint x="306.5" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_house_room_sl" value="1  дом" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_house_room">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_house_room_dl" value="1..*  комнаты" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_house_room">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_room_device" value="содержит" style="startArrow=diamond;startFill=0;endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5063;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5108;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_room" target="cls_device">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_room_device_sl" value="1  комната" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_room_device">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="26" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_room_device_dl" value="0..*  устройства" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_room_device">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_device" value="" style="endArrow=open;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.2516;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_hub" target="cls_device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1223" y="345" />
+              <mxPoint x="1010.0" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_device_sl" value="1  хаб" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_hub_device">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-14" y="18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_device_dl" value="0..*  устройства" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_hub_device">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_scenario" value="" style="startArrow=diamond;startFill=1;endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.7921;exitY=1.0;exitDx=0;exitDy=0;entryX=0.3784;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_hub" target="cls_scenario">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1470" y="345" />
+              <mxPoint x="1620" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_scenario_sl" value="1  хаб" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_hub_scenario">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_hub_scenario_dl" value="0..*  сценарии" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_hub_scenario">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-18" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_scen_act" value="управляет" style="endArrow=open;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.3243;exitY=1.0;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_scenario" target="cls_actuator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="750.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_scen_act_sl" value="0..*  сценарии" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_scen_act">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-20" y="18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_scen_act_dl" value="1..*  актуаторы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_scen_act">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="20" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_scen_sens" value="считывает показания" style="endArrow=open;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.7568;exitY=1.0;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_scenario" target="cls_sensor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1760" y="626" />
+              <mxPoint x="1895" y="626" />
+              <mxPoint x="1895" y="1067" />
+              <mxPoint x="155" y="1067" />
+              <mxPoint x="155" y="741.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_scen_sens_sl" value="0..*  сценарии" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_scen_sens">
+          <mxGeometry x="-0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-20" y="18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_scen_sens_dl" value="1..*  датчики" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Segoe UI;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel_scen_sens">
+          <mxGeometry x="0.78" y="0" relative="1" as="geometry">
+            <mxPoint x="-20" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_sens_dev" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_sensor" target="cls_device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620.0" y="622" />
+              <mxPoint x="1010.0" y="622" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_act_dev" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_actuator" target="cls_device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260.0" y="622" />
+              <mxPoint x="1010.0" y="622" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_temp_sens" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_temp" target="cls_sensor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="395.0" y="868" />
+              <mxPoint x="620.0" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_mot_sens" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_motion" target="cls_sensor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770.0" y="868" />
+              <mxPoint x="620.0" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_heat_act" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_heater" target="cls_actuator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1197.5" y="868" />
+              <mxPoint x="1260.0" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gen_lamp_act" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cls_lamp" target="cls_actuator">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1577.5" y="868" />
+              <mxPoint x="1260.0" y="868" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_rule7" value="{текущаяМощностьВт &amp;lt;= лимитМощностиВт}&lt;br/&gt;Правило 7: лимит электросети" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="624" y="58" width="315" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule7_link" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.2;" edge="1" parent="1" source="note_rule7" target="cls_house">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule2" value="{5 &amp;lt;= целеваяТемпература &amp;lt;= 35}&lt;br/&gt;Правило 2: диапазон температур" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="135" y="599" width="255" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule2_link" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.2;" edge="1" parent="1" source="note_rule2" target="cls_room">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule5" value="{0 &amp;lt;= уровеньЗаряда &amp;lt;= 100}&lt;br/&gt;Правило 5: границы заряда" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="445" width="195" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule5_link" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.2;" edge="1" parent="1" source="note_rule5" target="cls_device">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule3" value="{запуск запрещён, если хотя бы&lt;br/&gt;один датчик Недоступен}&lt;br/&gt;Правило 3: целостность сценария" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1655" y="295" width="235" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule3_link" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.2;" edge="1" parent="1" source="note_rule3" target="cls_scenario">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule1" value="{выполнение команды запрещено&lt;br/&gt;при статусе Выключен или&lt;br/&gt;Неисправен}&lt;br/&gt;Правило 1: неиспр. оборудование" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=10.5;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="843" y="707" width="225" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="note_rule1_link" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.2;" edge="1" parent="1" source="note_rule1" target="cls_actuator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

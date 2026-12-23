@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Antigravity UML Generator" version="24.7.17">
+  <diagram id="diagram-1" name="Page-1">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="740" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" value="Симулятор умного дома" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#1f2937;strokeWidth=2;verticalAlign=top;fontSize=16;fontStyle=1;spacingTop=10;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="240" y="28" width="970" height="684" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_resident" value="Жилец" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f3f4f6;strokeColor=#1f2937;strokeWidth=1.6;fontSize=13;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="63" y="153" width="44" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_owner" value="Владелец" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f3f4f6;strokeColor=#1f2937;strokeWidth=1.6;fontSize=13;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="63" y="463" width="44" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_owner_resident" value="" style="endArrow=block;endFill=0;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_owner" target="actor_resident">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_climate" value="Настроить климат в комнате" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="315" y="85" width="270" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_actuator" value="Управлять актуатором вручную" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="315" y="195" width="270" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_monitor" value="&lt;b&gt;Провести цикл мониторинга дома&lt;/b&gt;&lt;hr size='1' noshade style='margin:5px 0;border-color:#1d4ed8;'/&gt;extension points:&lt;br/&gt;опрос датчиков&lt;br/&gt;анализ показаний" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="295" y="315" width="310" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_devices" value="Вести состав комнат и устройств" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="315" y="480" width="270" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_scenarios" value="Управлять сценариями автоматизации" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#1d4ed8;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="300" y="590" width="300" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_power" value="Проверить лимит&lt;br/&gt;энергопотребления" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#15803d;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="855" y="125" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_sensor_fail" value="Обработать отказ датчика" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#b91c1c;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="855" y="315" width="260" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_emergency" value="Перевести дом в аварийный режим" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#b91c1c;strokeWidth=1.6;fontSize=12.5;fontStyle=1;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="840" y="515" width="290" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_1" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_resident" target="uc_climate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_2" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_resident" target="uc_actuator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_3" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_resident" target="uc_monitor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_4" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_owner" target="uc_devices">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc_5" value="" style="endArrow=none;html=1;strokeColor=#1f2937;strokeWidth=1.5;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="actor_owner" target="uc_scenarios">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_1" value="«include»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#15803d;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_climate" target="uc_power">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_2" value="«include»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#15803d;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_actuator" target="uc_power">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_3" value="«include»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#15803d;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="uc_monitor" target="uc_power">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_1" value="«extend»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#b91c1c;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.31;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_sensor_fail" target="uc_monitor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_ext1" value="condition: {датчик не ответил на опрос}&lt;br/&gt;extension point: опрос датчиков" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=11;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="755" y="388" width="265" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="note_link_1" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.1;exitX=0.15;exitY=0.0;exitDx=0;exitDy=0;" edge="1" parent="1" source="note_ext1" target="ext_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_2" value="«extend»" style="endArrow=open;dashed=1;dashPattern=6 4;html=1;strokeColor=#b91c1c;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.12;exitY=0.2;exitDx=0;exitDy=0;entryX=0.93;entryY=0.76;entryDx=0;entryDy=0;" edge="1" parent="1" source="uc_emergency" target="uc_monitor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note_ext2" value="condition: {резкое падение температуры}&lt;br/&gt;extension point: анализ показаний" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#fffbeb;strokeColor=#b45309;fontSize=11;align=left;spacingLeft=8;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="680" y="608" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="note_link_2" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=1;strokeColor=#b45309;strokeWidth=1.1;exitX=0.25;exitY=0.0;exitDx=0;exitDy=0;" edge="1" parent="1" source="note_ext2" target="ext_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

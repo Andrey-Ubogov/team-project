@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="740" viewBox="0 0 1240 740">
+<defs>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #1a1a1a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .actor-lbl { font-size: 13px; font-weight: 600; }
+    .uc-lbl { font-size: 12.5px; font-weight: 600; }
+    .uc-ext { font-size: 11px; fill: #333333; }
+    .edge-lbl { font-size: 11.5px; fill: #222222; }
+    .note-txt { font-size: 11px; fill: #222222; }
+    .cls-name { font-size: 13.5px; font-weight: 700; }
+    .cls-name-abs { font-size: 13.5px; font-weight: 700; font-style: italic; }
+    .cls-abs-tag { font-size: 10.5px; fill: #444444; }
+    .cls-item { font-size: 11.2px; font-family: Consolas, "Courier New", monospace; }
+    .cls-item-abs { font-size: 11.2px; font-family: Consolas, "Courier New", monospace; font-style: italic; }
+    .mult { font-size: 11.5px; font-weight: 700; fill: #111111; }
+  </style>
+</defs>
+<rect x="0" y="0" width="1240" height="740" fill="#ffffff"/>
+<rect x="240" y="28" width="970" height="684" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text x="725.0" y="56" text-anchor="middle" class="title">Симулятор умного дома</text>
+<circle cx="85" cy="166" r="11" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="85" y1="177" x2="85" y2="207" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="66" y1="189" x2="104" y2="189" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="85" y1="207" x2="70" y2="235" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="85" y1="207" x2="100" y2="235" stroke="#1f2937" stroke-width="1.6"/>
+<text x="85" y="255" text-anchor="middle" class="actor-lbl">Жилец</text>
+<circle cx="85" cy="476" r="11" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="85" y1="487" x2="85" y2="517" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="66" y1="499" x2="104" y2="499" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="85" y1="517" x2="70" y2="545" stroke="#1f2937" stroke-width="1.6"/>
+<line x1="85" y1="517" x2="100" y2="545" stroke="#1f2937" stroke-width="1.6"/>
+<text x="85" y="565" text-anchor="middle" class="actor-lbl">Владелец</text>
+<line x1="85" y1="463" x2="85" y2="273" stroke="#1f2937" stroke-width="1.5"/>
+<polygon points="85.0,261.0 90.7,272.7 79.3,272.7" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<ellipse cx="450.0" cy="122.0" rx="135.0" ry="37.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="450.0" y="126.0" text-anchor="middle" class="uc-lbl">Настроить климат в комнате</text>
+<ellipse cx="450.0" cy="232.0" rx="135.0" ry="37.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="450.0" y="236.0" text-anchor="middle" class="uc-lbl">Управлять актуатором вручную</text>
+<ellipse cx="450.0" cy="374.0" rx="155.0" ry="59.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="450.0" y="349" text-anchor="middle" class="uc-lbl">Провести цикл мониторинга дома</text>
+<line x1="313" y1="361" x2="587" y2="361" stroke="#1d4ed8" stroke-width="1"/>
+<text x="450.0" y="379" text-anchor="middle" class="uc-ext" style="font-style:italic;">extension points:</text>
+<text x="450.0" y="394" text-anchor="middle" class="uc-ext" style="">опрос датчиков</text>
+<text x="450.0" y="409" text-anchor="middle" class="uc-ext" style="">анализ показаний</text>
+<ellipse cx="450.0" cy="517.0" rx="135.0" ry="37.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="450.0" y="521.0" text-anchor="middle" class="uc-lbl">Вести состав комнат и устройств</text>
+<ellipse cx="450.0" cy="627.0" rx="150.0" ry="37.0" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+<text x="450.0" y="631.0" text-anchor="middle" class="uc-lbl">Управлять сценариями автоматизации</text>
+<ellipse cx="985.0" cy="165.0" rx="130.0" ry="40.0" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+<text x="985.0" y="161.0" text-anchor="middle" class="uc-lbl">Проверить лимит</text>
+<text x="985.0" y="178.0" text-anchor="middle" class="uc-lbl">энергопотребления</text>
+<ellipse cx="985.0" cy="352.0" rx="130.0" ry="37.0" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="985.0" y="356.0" text-anchor="middle" class="uc-lbl">Обработать отказ датчика</text>
+<ellipse cx="985.0" cy="553.0" rx="145.0" ry="38.0" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.6"/>
+<text x="985.0" y="557.0" text-anchor="middle" class="uc-lbl">Перевести дом в аварийный режим</text>
+<line x1="107.0" y1="195" x2="315" y2="122.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="107.0" y1="195" x2="315" y2="232.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="107.0" y1="195" x2="295" y2="374.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="107.0" y1="505" x2="315" y2="517.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="107.0" y1="505" x2="300" y2="627.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="585" y1="122" x2="855" y2="152" stroke="#15803d" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="845.6,155.3 855.0,152.0 846.5,146.7" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="686.2" y="115.0" width="67.6" height="18.0" fill="#ffffff" rx="2"/>
+<text x="720.0" y="128.0" text-anchor="middle" class="edge-lbl">«include»</text>
+<line x1="585" y1="232" x2="858" y2="178" stroke="#15803d" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="850.0,184.0 858.0,178.0 848.3,175.5" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="688.2" y="186.0" width="67.6" height="18.0" fill="#ffffff" rx="2"/>
+<text x="722.0" y="199.0" text-anchor="middle" class="edge-lbl">«include»</text>
+<line x1="590" y1="345" x2="882" y2="196" stroke="#15803d" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="876.0,204.0 882.0,196.0 872.0,196.2" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="711.2" y="251.0" width="67.6" height="18.0" fill="#ffffff" rx="2"/>
+<text x="745.0" y="264.0" text-anchor="middle" class="edge-lbl">«include»</text>
+<line x1="855" y1="352" x2="605" y2="352" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="614.0,347.7 605.0,352.0 614.0,356.3" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="699.4" y="327.0" width="61.2" height="18.0" fill="#ffffff" rx="2"/>
+<text x="730.0" y="340.0" text-anchor="middle" class="edge-lbl">«extend»</text>
+<polygon points="755,388 1008,388 1020,400 1020,436 755,436" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+<polyline points="1008,388 1008,400 1020,400" fill="none" stroke="#b45309" stroke-width="1.2"/>
+<text x="765" y="408.0" class="note-txt">condition: {датчик не ответил на опрос}</text>
+<text x="765" y="423.0" class="note-txt">extension point: опрос датчиков</text>
+<line x1="795" y1="388" x2="795" y2="352" stroke="#b45309" stroke-width="1.1" stroke-dasharray="4 4"/>
+<line x1="875" y1="528" x2="588" y2="405" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="6 4"/>
+<polyline points="598.0,404.5 588.0,405.0 594.6,412.5" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="704.4" y="465.0" width="61.2" height="18.0" fill="#ffffff" rx="2"/>
+<text x="735.0" y="478.0" text-anchor="middle" class="edge-lbl">«extend»</text>
+<polygon points="680,608 948,608 960,620 960,656 680,656" fill="#fffbeb" stroke="#b45309" stroke-width="1.2"/>
+<polyline points="948,608 948,620 960,620" fill="none" stroke="#b45309" stroke-width="1.2"/>
+<text x="690" y="628.0" class="note-txt">condition: {резкое падение температуры}</text>
+<text x="690" y="643.0" class="note-txt">extension point: анализ показаний</text>
+<line x1="755" y1="608" x2="735" y2="486" stroke="#b45309" stroke-width="1.1" stroke-dasharray="4 4"/>
+</svg>

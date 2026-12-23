@@ -1,0 +1,19 @@
+# Build artifacts
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.suo
+*.user
+bin/
+obj/
+build/
+.vs/
+x64/
+Debug/
+Release/
+__pycache__/
+*.pyc
+~$*.docx
